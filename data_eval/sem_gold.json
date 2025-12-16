@@ -1,0 +1,33 @@
+{
+  "66.mp3": {
+    "summary_ref": "Pour finaliser votre commande, vous devez choisir le mode de paiement et le type de livraison. Le bouton, confirmer la commande, devient actif seulement après que vous ayez choisi ces options.",
+    "action_items_ref": [
+      "Choisir le mode de paiement",
+      "Choisir le type de livraison"
+    ],
+    "ner_ref": [
+      {"text": "commande", "label": "MISC"}
+    ]
+  },
+
+  "33.mp3": {
+    "summary_ref": "Sur cette page, vous pouvez ajouter des nouvelles fleurs saisir leur nom, catégorie, prix et une description. Lors des consultations des produits sur peut modifier ou supprimer des fleurs dans la boutique.",
+    "action_items_ref": [
+      "Suivre les étapes indiquées"
+    ],
+    "ner_ref": [
+      {"text": "processus", "label": "MISC"}
+    ]
+  },
+
+  "hereux.mp3": {
+    "summary_ref": "Franchement je suis super content ! C’est excellent, merci beaucoup. J’adore ce service, c’est vraiment parfait",
+    "action_items_ref": [],
+    "ner_ref": []
+  },
+  "arb.mp3": {
+    "summary_ref": "السلام عليكم، أنا فرحانة برشا خاطر الخدمة اليوم مشات باهي، أما بصراحة عندي شوية قلق من الامتحان الجاي",
+    "action_items_ref": [],
+    "ner_ref": []
+  }
+}

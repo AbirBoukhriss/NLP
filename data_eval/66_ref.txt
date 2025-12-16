@@ -1,0 +1,1 @@
+Pour finaliser votre commande, vous devez choisir la méthode de paiement et le type de livraison. Le bouton Confirmer la commande devient actif seulement après que vous avez choisi ses options.

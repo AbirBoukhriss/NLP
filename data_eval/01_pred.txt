@@ -1,0 +1,3 @@
+Après la connexion d'utilisateur, vous arrivez sur la page d'accueil.
+Ici, vous voyez plusieurs boutiques de fleurs. En cliquant sur une boutique,
+vous pouvez voir toutes les fleurs de cette boutique.

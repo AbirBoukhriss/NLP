@@ -1,0 +1,74 @@
+{
+  "n_files": 4,
+  "avg_rouge1_f": 0.595425407925408,
+  "avg_rouge2_f": 0.5040465747702589,
+  "avg_rougeL_f": 0.5829254079254079,
+  "avg_action_items_f1": 0.0,
+  "avg_ner_f1": 0.0,
+  "by_file": [
+    {
+      "file": "66.mp3",
+      "language": "fr",
+      "latency_ms": 6326.186899997992,
+      "rouge1_f": 0.8923076923076922,
+      "rouge2_f": 0.8253968253968254,
+      "rougeL_f": 0.8923076923076922,
+      "action_items_f1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ner_f1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "file": "33.mp3",
+      "language": "fr",
+      "latency_ms": 4317.66199998674,
+      "rouge1_f": 0.9393939393939394,
+      "rouge2_f": 0.875,
+      "rougeL_f": 0.9393939393939394,
+      "action_items_f1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ner_f1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "file": "hereux.mp3",
+      "language": "fr",
+      "latency_ms": 3993.637999985367,
+      "rouge1_f": 0.55,
+      "rouge2_f": 0.31578947368421056,
+      "rougeL_f": 0.5,
+      "action_items_f1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ner_f1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "file": "arb.mp3",
+      "language": "ar",
+      "latency_ms": 4578.11549998587,
+      "rouge1_f": 0.0,
+      "rouge2_f": 0.0,
+      "rougeL_f": 0,
+      "action_items_f1": null,
+      "ner_f1": null
+    }
+  ]
+}

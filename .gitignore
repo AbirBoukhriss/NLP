@@ -1,0 +1,18 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Outputs / generated
+outputs/
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Data (optionnel)
+# si tu veux PAS publier tes audios / refs
+# data/
+# data_eval/

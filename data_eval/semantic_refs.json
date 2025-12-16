@@ -1,0 +1,16 @@
+{
+  "arb.mp3": {
+    "summary_ref": "Résumé humain ici...",
+    "actions_ref": [
+      "Envoyer le document demain",
+      "Appeler le client"
+    ],
+    "decisions_ref": [
+      "La réunion est reportée à lundi"
+    ],
+    "ner_ref": [
+      {"text": "Tunis", "label": "LOC"},
+      {"text": "ESPRIM", "label": "ORG"}
+    ]
+  }
+}
